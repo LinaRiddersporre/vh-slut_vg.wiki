@@ -8,7 +8,7 @@ använd samma färgschema som finns. <br>
 ## Styling
 All brödtext (alla paragrafer) ska vara Helvetica, resterande i Verdana.
 
-##Färgerna ska gå i blått och gult.
+ Färgerna ska gå i blått och gult.
  Bakgrundsfärgen i gult (yellow). <br>
  Textfärgen ska vara svart. <br>
  Navigationsbaren: rgb(106, 106, 238) <br>
