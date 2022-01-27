@@ -1,5 +1,5 @@
 Välkommen till projekt Gritty Café.
-## Grund regler
+## Grundregler
 HTML 5 <br>
 CSS 3 <br>
 Följ den befintliga strukturen <br>
